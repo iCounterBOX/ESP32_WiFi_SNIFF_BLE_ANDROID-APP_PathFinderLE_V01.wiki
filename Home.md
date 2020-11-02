@@ -68,7 +68,7 @@ State: 21.04.20
 
 Example code ( https://github.com/iCounterBOX/ESP32_WiFi_SNIFF_BLE_ANDROID-APP_PathFinderLE_V01/tree/master/EXAMPLES/ESP32_bleWrite2Mobile )  is sniffing MAC and just send some CHAR letters vis BLE to my mobile phone.
 I test  this with android-App: BLE SCANNER.
-Is working fine and is schowing that it is basically possible to combine this promiscuous-Mode in combination with the BLE from the ESP32
+Is working fine and is showing that it is basically possible to combine this promiscuous-Mode in combination with the BLE from the ESP32
 
 
  
