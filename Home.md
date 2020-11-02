@@ -33,6 +33,28 @@ PathFinder already provides some very meaningful statistics ... like visitor sta
 - Counting on C19 Exposure-Notification-Beacons
 
 
+
+
+
+# what do we need to run PathFinder?
+
+The PathFinder Android APP is self-sufficient!
+Does not need WiFi (Home LAN or something else..) - does not burden the data volume (from your provider)!
+
+The ESP32 Espresif MCU is required for PathFinder to scan  WiFi beacons - but not a MUST!
+
+**Pathfinder APP / WITHOUT M5 (ESP-32):**
+
+WiFi beacon scan is NOT done. This means that ONLY statistical evaluations are available for BT / BLE and EXPOSURE (C19).
+
+**Pathfinder APP / WITH M5 (ESP-32):**
+
+In this combination, ESP (e.g. M5) scans the WiFi. ESP periodically transmits the collected WiFi beacons via BT to the PathFinder APP.
+In the PathFinder APP, these scans are then stored in a SQlite DB for further processing.
+
+
+# Some (possible) UseCases
+
 ![image](https://user-images.githubusercontent.com/37293282/97839900-5db18100-1ce3-11eb-8bde-2da511924493.png)
 
 From our point of view the "**Market Density Indicator**" is a very strong UC 
@@ -41,9 +63,6 @@ The scenario:
 In times of Corona we want to avoid very full supermarkets. And there are also long queues at the cash registers and no parking spaces in front of the market.
 
 In the Market  PathFinder works as a data provider. The data is sent to the backend in the cloud.. The supermarket customer ONLY needs the PathFinder APP to receive the Market Density-Information.
-
-
-
 
 
 
@@ -68,7 +87,21 @@ State: 21.04.20
 
 Example code ( https://github.com/iCounterBOX/ESP32_WiFi_SNIFF_BLE_ANDROID-APP_PathFinderLE_V01/tree/master/EXAMPLES/ESP32_bleWrite2Mobile )  is sniffing MAC and just send some CHAR letters vis BLE to my mobile phone.
 I test  this with android-App: BLE SCANNER.
-Is working fine and is showing that it is basically possible to combine this promiscuous-Mode in combination with the BLE from the ESP32
+Is working fine and is schowing that it is basically possible to combine this promiscuous-Mode in combination with the BLE from the ESP32
 
 
  
+**Release/Version-Log:**
+
+PathFinder_V2:
+* new function FREEZE ( freeze the beacons arround you in a DB - any NEW device will trigger an Alarm)
+* Covid19 / Contact Tracing Beacons / Exposure Notification ( Strong for counting as well )
+* GEO-MAP-View - Devices that are close to PathFinder are displayed in RealTime on a map
+* Visitor-History-Graph - Shows the number of devices over time
+* Backup - The user saves all SQlite data collected by PathFinder on the SD
+
+
+
+PathFinder_V1:
+* first working-together between ESP32 and pLE-APP
+* basic research + learning
