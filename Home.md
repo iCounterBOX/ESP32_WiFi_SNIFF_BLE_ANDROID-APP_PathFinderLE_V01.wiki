@@ -1,4 +1,8 @@
-# PathFinderLE_V02
+# PathFinderLE  - M5 MODULE
+
+In THIS repo we have the INO code for the M5 Stick to measure (track) Mobile Devices and transfer those Data to the PathFinder APP.
+
+Repo for PathFinder APP: https://github.com/iCounterBOX/PathFinderLE-Android-APP
 
 ![image](https://user-images.githubusercontent.com/37293282/97838122-d9a9ca00-1cdf-11eb-957b-64715ebd4b73.png)
 
@@ -83,15 +87,11 @@ Quite new for me is this BLE-Topoic as the NodeMCU does not have the BLE on boar
 
 ![image](https://user-images.githubusercontent.com/37293282/79845188-f8d4b000-83bc-11ea-8fa2-819493c353c6.png)
 
-State: 21.04.20
-
-Example code ( https://github.com/iCounterBOX/ESP32_WiFi_SNIFF_BLE_ANDROID-APP_PathFinderLE_V01/tree/master/EXAMPLES/ESP32_bleWrite2Mobile )  is sniffing MAC and just send some CHAR letters vis BLE to my mobile phone.
-I test  this with android-App: BLE SCANNER.
-Is working fine and is schowing that it is basically possible to combine this promiscuous-Mode in combination with the BLE from the ESP32
-
-
- 
 **Release/Version-Log:**
+
+Sept. 2021: 
+* some update concerning Android-Libs to get compiled in android studio  
+* moved the PathFinder-Code to: https://github.com/iCounterBOX/PathFinderLE-Android-APP
 
 PathFinder_V2:
 * new function FREEZE ( freeze the beacons arround you in a DB - any NEW device will trigger an Alarm)
